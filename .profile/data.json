@@ -1,0 +1,292 @@
+{
+ "key": "7cc9a723",
+ "stars": 8,
+ "contributions": 133,
+ "repos": 14,
+ "followers": 2,
+ "languages": [
+  [
+   "Java",
+   2593342
+  ],
+  [
+   "Kotlin",
+   2102427
+  ],
+  [
+   "C++",
+   1924878
+  ],
+  [
+   "Python",
+   328441
+  ],
+  [
+   "C",
+   227457
+  ],
+  [
+   "QML",
+   204489
+  ],
+  [
+   "HTML",
+   174714
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 11,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 21,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 5,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 17,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 6
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "CobbleAuth",
+   "url": "https://github.com/0kogg/CobbleAuth",
+   "text": "Seamless, passwordless authentication for offline, Bedrock, and mixed Minecraft servers.",
+   "fork": false,
+   "stars": 5,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "WorstImageFormat",
+   "url": "https://github.com/0kogg/WorstImageFormat",
+   "text": "WIM3/WIM2 experimental image codec - Python frontend, portable C++17 core",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": [
+    "experiment",
+    "image",
+    "image-format",
+    "compression",
+    "cpp",
+    "image-codec",
+    "lossless",
+    "pillow",
+    "python",
+    "wavelet"
+   ]
+  },
+  {
+   "name": "re.jected",
+   "url": "https://github.com/0kogg/re.jected",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "CrossRing",
+   "url": "https://github.com/0kogg/CrossRing",
+   "text": "Connector to connect the symPhone mod to other phone mods.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "syphone",
+   "url": "https://github.com/0kogg/syphone",
+   "text": "Phones that are very smart",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "hatOS",
+   "url": "https://github.com/0kogg/hatOS",
+   "text": "AOSP inspired UI in Kotlin, designed to be compatible with Minecraft mods",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "web-quiz-framework",
+   "url": "https://github.com/0kogg/web-quiz-framework",
+   "text": ".MD/.json schema-driven Static Quiz Site Generator",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "heydan.risk",
+   "url": "https://github.com/0kogg/heydan.risk",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "wikistego",
+   "url": "https://github.com/0kogg/wikistego",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "0kogg",
+   "url": "https://github.com/0kogg/0kogg",
+   "text": "My LOVELY profile",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "Samsung_USBC_Headset_20190816_Linux_Fix",
+   "url": "https://github.com/0kogg/Samsung_USBC_Headset_20190816_Linux_Fix",
+   "text": "Microphone fix for the Samsung_USBC_Headset_20190816 on Linux that uses PipeWire.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "cv710userspace",
+   "url": "https://github.com/0kogg/cv710userspace",
+   "text": "Linux userspace capture driver for the AVerMedia ExtremeCap U3 (CV710)",
+   "fork": false,
+   "stars": 0,
+   "language": "C++",
+   "topics": [
+    "avermedia",
+    "cv710"
+   ]
+  },
+  {
+   "name": "Ayo-Thats-Kinda-Party-Popper-Emoji",
+   "url": "https://github.com/0kogg/Ayo-Thats-Kinda-Party-Popper-Emoji",
+   "text": "Ayo that's kinda 🎉🎉🎉🎉🎉🎉",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "avmcv710",
+   "url": "https://github.com/0kogg/avmcv710",
+   "text": "Linux kernel space capture driver for the AVerMedia ExtremeCap U3 (CV710)",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": [
+    "avermedia",
+    "cv710"
+   ]
+  }
+ ]
+}
