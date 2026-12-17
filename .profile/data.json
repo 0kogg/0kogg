@@ -1,8 +1,8 @@
 {
- "key": "294c745c",
+ "key": "b472faa1",
  "stars": 8,
- "contributions": 134,
- "repos": 14,
+ "contributions": 136,
+ "repos": 15,
  "followers": 2,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "Kotlin",
-   2102427
+   2117025
   ],
   [
    "C++",
@@ -19,19 +19,19 @@
   ],
   [
    "Python",
-   328441
+   336991
   ],
   [
    "C",
    227457
   ],
   [
-   "QML",
-   204489
+   "TypeScript",
+   211979
   ],
   [
-   "HTML",
-   174714
+   "QML",
+   204489
   ]
  ],
  "days": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 4,
     "day": 17,
     "today": true
    },
@@ -181,6 +181,15 @@
    "fork": false,
    "stars": 1,
    "language": "C++",
+   "topics": []
+  },
+  {
+   "name": "aos",
+   "url": "https://github.com/0kogg/aos",
+   "text": "Aurora Online Services (AOS) backend - Cloudflare Workers edge and Rust core",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {
