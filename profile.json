@@ -18,8 +18,8 @@
     "buttons"
   ],
   "hidden": [
-    "about",
     "stack",
+    "about",
     "streak"
   ],
   "hero": {
@@ -121,10 +121,6 @@
   },
   "socials": {
     "items": [
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
       {
         "icon": "brand:discord",
         "url": "https://discord.com/"
