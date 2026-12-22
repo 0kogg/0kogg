@@ -1,7 +1,7 @@
 {
- "key": "822f3b82",
- "stars": 12,
- "contributions": 237,
+ "key": "545c1eda",
+ "stars": 13,
+ "contributions": 240,
  "repos": 17,
  "followers": 2,
  "languages": [
@@ -19,7 +19,7 @@
   ],
   [
    "Rust",
-   1351240
+   1358990
   ],
   [
    "Python",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 25,
+    "c": 28,
     "day": 22,
     "today": true
    },
@@ -141,12 +141,21 @@
    "url": "https://github.com/0kogg/hyd.rs",
    "text": "heydan.risk rust port",
    "fork": false,
-   "stars": 4,
+   "stars": 5,
    "language": "Rust",
    "topics": []
   }
  ],
  "all": [
+  {
+   "name": "hyd.rs",
+   "url": "https://github.com/0kogg/hyd.rs",
+   "text": "heydan.risk rust port",
+   "fork": false,
+   "stars": 5,
+   "language": "Rust",
+   "topics": []
+  },
   {
    "name": "CobbleAuth",
    "url": "https://github.com/0kogg/CobbleAuth",
@@ -154,15 +163,6 @@
    "fork": false,
    "stars": 5,
    "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "hyd.rs",
-   "url": "https://github.com/0kogg/hyd.rs",
-   "text": "heydan.risk rust port",
-   "fork": false,
-   "stars": 4,
-   "language": "Rust",
    "topics": []
   },
   {
