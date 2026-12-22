@@ -1,7 +1,7 @@
 {
- "key": "e2d9e90b",
- "stars": 9,
- "contributions": 227,
+ "key": "822f3b82",
+ "stars": 12,
+ "contributions": 237,
  "repos": 17,
  "followers": 2,
  "languages": [
@@ -19,7 +19,7 @@
   ],
   [
    "Rust",
-   1323287
+   1351240
   ],
   [
    "Python",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 15,
+    "c": 25,
     "day": 22,
     "today": true
    },
@@ -141,7 +141,7 @@
    "url": "https://github.com/0kogg/hyd.rs",
    "text": "heydan.risk rust port",
    "fork": false,
-   "stars": 1,
+   "stars": 4,
    "language": "Rust",
    "topics": []
   }
@@ -154,6 +154,15 @@
    "fork": false,
    "stars": 5,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "hyd.rs",
+   "url": "https://github.com/0kogg/hyd.rs",
+   "text": "heydan.risk rust port",
+   "fork": false,
+   "stars": 4,
+   "language": "Rust",
    "topics": []
   },
   {
@@ -175,15 +184,6 @@
     "python",
     "wavelet"
    ]
-  },
-  {
-   "name": "hyd.rs",
-   "url": "https://github.com/0kogg/hyd.rs",
-   "text": "heydan.risk rust port",
-   "fork": false,
-   "stars": 1,
-   "language": "Rust",
-   "topics": []
   },
   {
    "name": "re.jected",
@@ -272,7 +272,7 @@
    "text": "My LOVELY profile",
    "fork": false,
    "stars": 0,
-   "language": "Jupyter Notebook",
+   "language": null,
    "topics": []
   },
   {
